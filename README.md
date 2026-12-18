@@ -14,6 +14,8 @@ Smooth Raccoon: The Slippery Bandit is a top-down stealth game where you sneak t
 
 Built in **Godot 4.6.3**, playable in browser via **itch.io**.
 
+Want to try the game? [Smooth Raccoon](https://sagaciouspangolin.itch.io/smooth-racoon)
+
 ---
 
 ## Gameplay
